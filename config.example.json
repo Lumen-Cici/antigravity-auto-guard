@@ -1,0 +1,20 @@
+{
+  "green_decision": "auto_approve",
+  "defer_decision": "allow",
+  "red_decision": "deny",
+  "sensitive_file_decision": "allow",
+  "self_protect": true,
+  "allow_safe_chaining": true,
+  "max_chain_segments": 12,
+  "extra_safe_write_dirs": [],
+  "extra_forbidden_path_prefixes": [],
+  "extra_green_cmd_regexes": [],
+  "extra_green_pipe_filters": [],
+  "extra_yellow_cmd_patterns": [],
+  "extra_red_cmd_patterns": [],
+  "audit_log": {
+    "enabled": true,
+    "path": "",
+    "max_bytes": 2097152
+  }
+}
