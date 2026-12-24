@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#132238"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#F87171"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <!-- Subtle grid dots -->
+  <g fill="#334155" opacity="0.35">
+    <circle cx="48" cy="48" r="1.5"/><circle cx="88" cy="48" r="1.5"/><circle cx="128" cy="48" r="1.5"/>
+    <circle cx="48" cy="88" r="1.5"/><circle cx="88" cy="88" r="1.5"/>
+    <circle cx="1112" cy="232" r="1.5"/><circle cx="1152" cy="232" r="1.5"/>
+    <circle cx="1112" cy="272" r="1.5"/><circle cx="1152" cy="272" r="1.5"/>
+  </g>
+
+  <!-- Left Shield Icon -->
+  <g transform="translate(56, 76)">
+    <rect x="0" y="0" width="144" height="168" rx="24" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+    <path d="M72 26 L116 44 V86 C116 116 97 136 72 146 C47 136 28 116 28 86 V44 Z" fill="#0F172A" stroke="url(#cyan)" stroke-width="4"/>
+    <!-- Three traffic-light bars inside shield -->
+    <circle cx="52" cy="70" r="6" fill="url(#green)"/>
+    <rect x="64" y="66" width="32" height="8" rx="4" fill="#34D399" opacity="0.9"/>
+    <circle cx="52" cy="90" r="6" fill="url(#amber)"/>
+    <rect x="64" y="86" width="26" height="8" rx="4" fill="#FBBF24" opacity="0.9"/>
+    <circle cx="52" cy="110" r="6" fill="url(#red)"/>
+    <rect x="64" y="106" width="20" height="8" rx="4" fill="#F87171" opacity="0.9"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="236" y="114" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#F8FAFC">Antigravity Auto Guard</text>
+  <text x="236" y="150" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" fill="#94A3B8">Mode-Aware PreToolUse Safety Hook for Google Antigravity</text>
+
+  <!-- Mode Flow Pills -->
+  <g transform="translate(236, 178)">
+    <!-- Request Review pill -->
+    <rect x="0" y="0" width="410" height="66" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="18" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#38BDF8">REQUEST REVIEW MODE  -&gt;  SIMULATED AUTO</text>
+    <text x="18" y="50" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1">Green: auto_approve  |  Yellow: allow (prompt)  |  Red: deny</text>
+
+    <!-- Turbo pill -->
+    <rect x="434" y="0" width="410" height="66" rx="12" fill="#1E293B" stroke="#10B981" stroke-width="1.5"/>
+    <text x="452" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#34D399">TURBO MODE  -&gt;  TRUE NATIVE TURBO</text>
+    <text x="452" y="50" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1">Zero popups on pipes/chains  |  Optional hard safety floor</text>
+  </g>
+
+  <!-- Bottom feature tags -->
+  <text x="236" y="280" font-family="Consolas, monospace" font-size="13" fill="#64748B">Zero-Dep Python 3.9+  •  Quote-Aware Safe Chaining  •  Windows / macOS / Linux  •  MIT License</text>
+</svg>

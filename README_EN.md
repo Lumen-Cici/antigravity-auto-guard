@@ -1,11 +1,21 @@
-# Antigravity Auto Guard
+<div align="center">
 
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
-[![Dependencies: None](https://img.shields.io/badge/Dependencies-Zero-brightgreen.svg)](#features)
-[![Platform: Windows | macOS | Linux](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#quick-start)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+<img src="./assets/banner.svg" alt="Antigravity Auto Guard Banner" width="100%"/>
 
-English | [简体中文](./README.md)
+<p>
+  <a href="https://github.com/Lumen-Cici/antigravity-auto-guard/actions/workflows/ci.yml"><img src="https://github.com/Lumen-Cici/antigravity-auto-guard/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white" alt="Python 3.9+"/></a>
+  <img src="https://img.shields.io/badge/Dependencies-Zero-10B981" alt="Zero Dependencies"/>
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-64748B" alt="Cross-Platform"/>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-F59E0B" alt="MIT License"/></a>
+  <a href="https://github.com/Lumen-Cici/antigravity-auto-guard/stargazers"><img src="https://img.shields.io/github/stars/Lumen-Cici/antigravity-auto-guard?style=flat&color=38BDF8" alt="GitHub Stars"/></a>
+</p>
+
+<p>
+  <b>English</b> · <a href="./README.md">简体中文</a> · <a href="./CHANGELOG.md">Changelog</a> · <a href="./CONTRIBUTING.md">Contributing</a>
+</p>
+
+</div>
 
 A **mode-aware `PreToolUse` safety hook** for **Google Antigravity** that brings a customizable, three-tier **Auto-like approval workflow** to `Request Review` mode **without breaking `Turbo` mode**.
 
@@ -185,6 +195,12 @@ python -m unittest discover -s tests -v
 
 ---
 
+## Related Projects
+
+- [**Academic Paper Studio**](https://github.com/Lumen-Cici/academic-paper-studio) — Google Antigravity plugin & zero-dep CLI toolkit for academic theses & lab reports (three-line tables, De-AI prose auditing, OMML formula verification, and lossless WPS PDF math repair).
+
+---
+
 ## License
 
-[MIT](./LICENSE)
+[MIT](./LICENSE) — If this saved you from approval-prompt fatigue, consider giving it a ⭐!

@@ -1,11 +1,21 @@
-# Antigravity Auto Guard
+<div align="center">
 
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
-[![Dependencies: None](https://img.shields.io/badge/Dependencies-Zero-brightgreen.svg)](#%E7%89%B9%E6%80%A7%E4%BA%AE%E7%82%B9)
-[![Platform: Windows | macOS | Linux](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+<img src="./assets/banner.svg" alt="Antigravity Auto Guard Banner" width="100%"/>
 
-[English](./README_EN.md) | 简体中文
+<p>
+  <a href="https://github.com/Lumen-Cici/antigravity-auto-guard/actions/workflows/ci.yml"><img src="https://github.com/Lumen-Cici/antigravity-auto-guard/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white" alt="Python 3.9+"/></a>
+  <img src="https://img.shields.io/badge/Dependencies-Zero-10B981" alt="Zero Dependencies"/>
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-64748B" alt="Cross-Platform"/>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-F59E0B" alt="MIT License"/></a>
+  <a href="https://github.com/Lumen-Cici/antigravity-auto-guard/stargazers"><img src="https://img.shields.io/github/stars/Lumen-Cici/antigravity-auto-guard?style=flat&color=38BDF8" alt="GitHub Stars"/></a>
+</p>
+
+<p>
+  <b>简体中文</b> · <a href="./README_EN.md">English</a> · <a href="./CHANGELOG.md">更新日志</a> · <a href="./CONTRIBUTING.md">参与贡献</a>
+</p>
+
+</div>
 
 面向 **Google Antigravity** 的**模式自适应 `PreToolUse` 安全审查钩子**：针对无法开启或不想依赖原生 `Auto` 模式的场景，以 `Request Review` 为底座提供**红 / 黄 / 绿三档分级自动审批**，同时**完整保留 `Turbo` 模式的无感极速体验**。
 
@@ -344,6 +354,12 @@ python -m unittest discover -s tests -v
 
 ---
 
+## 相关项目
+
+- [**Academic Paper Studio**](https://github.com/Lumen-Cici/academic-paper-studio) — Google Antigravity 通用论文与实验报告插件（三线表、去 AI 味扫描、Word/WPS OMML 公式审查、WPS PDF 公式问号无损修复）。
+
+---
+
 ## License
 
-[MIT](./LICENSE)
+[MIT](./LICENSE) — 如果这个工具帮你省下了大量重复点击审批的时间，欢迎点个 ⭐ Star 支持！
